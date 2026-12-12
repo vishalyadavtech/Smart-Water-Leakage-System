@@ -1,0 +1,6 @@
+{
+  "name": "AquaGuard - Smart Water Leakage Reporting & Monitoring System",
+  "description": "Smart-city municipal water leakage management platform combining citizen reporting, GIS mapping, IoT flow sensors, automated alerts, and maintenance tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
